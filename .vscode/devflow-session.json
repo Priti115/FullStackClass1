@@ -1,0 +1,104 @@
+{
+  "1": {
+    "ticketId": 1,
+    "workingBranch": "feature-1-change-the-color-of-the-card-from-yellow-to-light-1",
+    "baseBranch": "main",
+    "branchReady": true,
+    "discoveredFiles": [
+      {
+        "path": "c:\\Users\\lenovo\\Desktop\\FullStackClass1\\menu\\food.css",
+        "relativePath": "menu/food.css",
+        "score": 0.99,
+        "matchedSymbols": [],
+        "relevantMethods": [],
+        "reasoning": [
+          "Found \"color\" in menu/food.css."
+        ]
+      },
+      {
+        "path": "c:\\Users\\lenovo\\Desktop\\FullStackClass1\\index.html",
+        "relativePath": "index.html",
+        "score": 0.4596428571428572,
+        "matchedSymbols": [],
+        "relevantMethods": [],
+        "reasoning": [
+          "Found \"color\" in index.html.",
+          "Found \"recipe\" in index.html."
+        ]
+      },
+      {
+        "path": "c:\\Users\\lenovo\\Desktop\\FullStackClass1\\menu\\food.html",
+        "relativePath": "menu/food.html",
+        "score": 0.4242857142857144,
+        "matchedSymbols": [],
+        "relevantMethods": [],
+        "reasoning": [
+          "Found \"color\" in menu/food.html.",
+          "Found \"light\" in menu/food.html.",
+          "Found \"make\" in menu/food.html.",
+          "Found \"recipe\" in menu/food.html."
+        ]
+      }
+    ],
+    "discoveryReasoning": [
+      "Ticket intent: Component Bug.",
+      "Found \"color\" in menu/food.css.",
+      "Found \"color\" in index.html.",
+      "Found \"color\" in menu/food.html."
+    ],
+    "agentPayload": {
+      "ticket": {
+        "id": 1,
+        "title": "change the color of the card from yellow to light pink",
+        "description": "<div>make the color of the card in the recipe pink form yellow </div>"
+      },
+      "relevantFiles": [
+        {
+          "path": "c:\\Users\\lenovo\\Desktop\\FullStackClass1\\menu\\food.css",
+          "relativePath": "menu/food.css",
+          "score": 0.99,
+          "matchedSymbols": [],
+          "relevantMethods": [],
+          "reasoning": [
+            "Found \"color\" in menu/food.css."
+          ],
+          "content": "*{\r\n    box-sizing: border-box;\r\n    margin: 10px;\r\n    padding: 0;\r\n    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\r\n}\r\n\r\nbody{\r\n    margin: 20px;\r\n    padding: 20px;\r\n    box-sizing: border-box;\r\n    /* display: inline-block; */\r\n    background-color: #f9f9f9;\r\n}\r\n\r\n.image {\r\n    width: 100%;\r\n    height: auto;\r\n    border-radius: 10px;\r\n    mix-blend-mode: multiply;\r\n    /* box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); */\r\n}\r\n\r\n.food-item {\r\n    width: 100%;\r\n    min-width: 900px;\r\n    margin: 20px auto;\r\n    padding: 20px;\r\n    border: 2px solid #ccc;\r\n    border-radius: 10px;\r\n    background-color: #fff9b4c9;\r\n    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);\r\n}"
+        },
+        {
+          "path": "c:\\Users\\lenovo\\Desktop\\FullStackClass1\\index.html",
+          "relativePath": "index.html",
+          "score": 0.4596428571428572,
+          "matchedSymbols": [],
+          "relevantMethods": [],
+          "reasoning": [
+            "Found \"color\" in index.html.",
+            "Found \"recipe\" in index.html."
+          ],
+          "content": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n    <meta charset=\"UTF-8\">\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n    <title>Recipe</title>\r\n    <style>\r\n        body {\r\n            font-family: Arial, sans-serif;\r\n            background-color: #f4f4f4;\r\n            color: #333;\r\n        }\r\n        h1 {\r\n            color: #2c3e50;\r\n        }\r\n        a {\r\n            display: block;\r\n            text-align: center;\r\n            margin-top: 20px;\r\n            font-size: 20px;\r\n            color: #2980b9;\r\n            text-decoration: none;\r\n        }\r\n        a:hover {\r\n            text-decoration: underline;\r\n        }</style>\r\n</head>\r\n<body>\r\n    <h1 style = 'text-align : center'>Recipe</h1>\r\n    <a href=\"./menu/food.html\">click me</a>\r\n</body>\r\n</html>"
+        },
+        {
+          "path": "c:\\Users\\lenovo\\Desktop\\FullStackClass1\\menu\\food.html",
+          "relativePath": "menu/food.html",
+          "score": 0.4242857142857144,
+          "matchedSymbols": [],
+          "relevantMethods": [],
+          "reasoning": [
+            "Found \"color\" in menu/food.html.",
+            "Found \"light\" in menu/food.html.",
+            "Found \"make\" in menu/food.html.",
+            "Found \"recipe\" in menu/food.html."
+          ],
+          "content": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n    <meta charset=\"UTF-8\">\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n    <title>food</title>\r\n    <link rel=\"stylesheet\" href=\"food.css\">\r\n</head>\r\n<body>\r\n    <h1 style=\"color: red; text-align: center;\">FOOD</h1>\r\n    <!-- image of the food -->\r\n    <!-- descriptions of the food  -->\r\n     <div class=\"container\">\r\n         <div class=\"biriyani food-item\">\r\n               <img src = \"biriyani.png\" class=\"image\" alt = \"Food Image\" style=\"width:300px;height:200px;\">\r\n               <h2>Biryani</h2>\r\n               <p> Biryani is a popular South Asian dish made with fragrant basmati rice, tender meat (chicken, mutton), or vegetables, layered with spices, herbs, and caramelized onions. It is cooked using the \"Dum\" method (slow cooking in a sealed pot) to infuse all the flavors.</p>\r\n             <h3>Ingredients:</h3>\r\n             <ul>\r\n                 <li>500g chicken (with bone, cut into pieces)</li>\r\n                 <li>1 cup yogurt</li>\r\n                 <li>1 tbsp ginger-garlic paste</li>\r\n                 <li>1 tsp red chili powder</li>\r\n                 <li>1 tsp turmeric powder</li>\r\n                 <li>1 tbsp biryani masala (or garam masala)</li>\r\n                 <li>1 tsp cumin powder</li>\r\n                 <li>1 tsp coriander powder</li>\r\n                 <li>Salt to taste</li>\r\n                 <li>1 tbsp lemon juice</li>\r\n             </ul>\r\n             <span clas = \"biriyani-span\">\r\n                 <h3>Steps:</h3>\r\n                 <ol>\r\n                     <li>Marinate the chicken with yogurt, ginger-garlic paste, spices, and lemon juice for at least 1 hour.</li>\r\n                     <li>In a large pot, boil water and add soaked basmati rice. Cook until 70% done, then drain.</li>\r\n                     <li>In a heavy-bottomed pot, layer marinated chicken, followed by half-cooked rice.</li>\r\n                     <li>Add fried onions, mint leaves, and coriander leaves on top.</li>\r\n                     <li>Seal the pot with dough or a tight lid and cook on low heat for 30-40 minutes.</li>\r\n                     <li>Serve hot with raita or salad.</li>\r\n                 </ol>\r\n             </span>\r\n           </div>\r\n\r\n         <div class=\"paneerTikka food-item\">\r\n               <img src = \"Paneer-Tikka.jpg\" class=\"image\" alt = \"Food Image\" style=\"width:300px;height:200px;\">\r\n               <h2>Paneer Tikka</h2>\r\n               <p> Paneer Tikka is a popular North Indian appetizer made with marinated paneer (Indian cottage cheese) and vegetables, grilled to perfection. It is smoky, spicy, and bursting with flavors, often served with mint chutney and lemon wedges.</p>\r\n             <h2>For Marination:</h2>\r\n    <ul>\r\n        <li>250g paneer (cut into cubes)</li>\r\n        <li>1 cup thick yogurt (hung curd preferred)</li>\r\n        <li>1 tbsp ginger-garlic paste</li>\r\n        <li>1 tsp red chili powder</li>\r\n        <li>½ tsp turmeric powder</li>\r\n        <li>1 tbsp tandoori masala (or garam masala)</li>\r\n        <li>1 tsp cumin powder</li>\r\n        <li>1 tsp coriander powder</li>\r\n        <li>1 tsp chaat masala</li>\r\n        <li>1 tbsp lemon juice</li>\r\n        <li>Salt to taste</li>\r\n        <li>1 tbsp mustard oil (optional, for smoky flavor)</li>\r\n    </ul>\r\n\r\n    <h2>For Vegetables:</h2>\r\n    <ul>\r\n        <li>1 bell pepper (cut into squares)</li>\r\n        <li>1 onion (cut into chunks)</li>\r\n        <li>1 tomato (deseeded & cut into chunks)</li>\r\n    </ul>\r\n\r\n    <h2>For Grilling & Garnish:</h2>\r\n    <ul>\r\n        <li>2 tbsp oil or ghee (for brushing)</li>\r\n        <li>1 tsp chaat masala (for sprinkling)</li>\r\n        <li>Fresh coriander leaves (chopped)</li>\r\n        <li>Lemon wedges</li>\r\n    </ul>\r\n<span clas = \"paneer-span\">\r\n                 <h2>Recipe Steps</h2>\r\n        \r\n        <h3>Step 1: Prepare the Marinade</h3>\r\n        <ol>\r\n            <li>In a bowl, whisk yogurt until smooth.</li>\r\n            <li>Add ginger-garlic paste, red chili powder, turmeric, tandoori masala, cumin, coriander, chaat masala, lemon juice, salt, and mustard oil. Mix well.</li>\r\n        </ol>\r\n        \r\n        <h3>Step 2: Marinate Paneer & Vegetables</h3>\r\n        <ol>\r\n            <li>Add paneer cubes, bell peppers, onions, and tomatoes to the marinade.</li>\r\n            <li>Gently coat everything well. Cover and refrigerate for <strong>at least 1 hour</strong> (2-3 hours for best flavor).</li>\r\n        </ol>\r\n        \r\n        <h3>Step 3: Skewer the Paneer & Vegetables</h3>\r\n        <ol>\r\n            <li>Soak wooden skewers in water for 20 mins (to prevent burning).</li>\r\n            <li>Alternately thread paneer and veggies onto skewers.</li>\r\n        </ol>\r\n        \r\n        <h3>Step 4: Grill the Paneer Tikka</h3>\r\n        <h4>Option 1: Oven/Grill Method</h4>\r\n        <ul>\r\n            <li>Preheat oven to <strong>200°C (390°F)</strong>.</li>\r\n            <li>Place skewers on a greased tray or grill rack.</li>\r\n            <li>Brush with oil and bake for <strong>15-20 mins</strong>, turning halfway, until slightly charred.</li>\r\n        </ul>\r\n        \r\n        <h4>Option 2: Stovetop (Tawa) Method</h4>\r\n        <ul>\r\n            <li>Heat a pan/tawa, brush with oil.</li>\r\n            <li>Cook skewers on medium heat, turning occasionally until golden and crisp.</li>\r\n        </ul>\r\n        \r\n        <h4>Option 3: Air Fryer Method</h4>\r\n        <ul>\r\n            <li>Air fry at <strong>180°C (350°F)</strong> for <strong>10-12 mins</strong>, flipping once.</li>\r\n        </ul>\r\n        \r\n        <h3>Step 5: Serve Hot</h3>\r\n        <ol>\r\n            <li>Sprinkle chaat masala and garnish with coriander.</li>\r\n            <li>Serve with <strong>mint chutney, onion rings, and lemon wedges</strong>.</li>\r\n        </ol>\r\n    </div>\r\n\r\n             </span>\r\n           </div>\r\n     \r\n     \r\n\r\n     </div>\r\n      <!-- ingredient heading -->\r\n       <!-- unordered list of ingredients needed -->\r\n        <!-- steps -->\r\n         <!-- ordered list of steps to make a recipe  -->\r\n    <a href=\"..\\index.html\">Home Page</a>\r\n</body>\r\n</html>"
+        }
+      ],
+      "symbols": [],
+      "methods": [],
+      "reasoning": [
+        "Ticket intent: Component Bug.",
+        "Found \"color\" in menu/food.css.",
+        "Found \"color\" in index.html.",
+        "Found \"color\" in menu/food.html."
+      ]
+    }
+  }
+}
